@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Valentine 💖</title>
+
+<style>
+body{
+    margin:0;
+    height:100vh;
+    overflow:hidden;
+    background: radial-gradient(circle at top, #240013, #000);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-family:'Segoe UI', cursive;
+    color:#fff;
+    text-align:center;
+    position:relative;
+}
+
+/* Love glow */
+.glow{
+    position:absolute;
+    inset:0;
+    background: radial-gradient(circle at center, rgba(255,77,109,0.2), transparent 70%);
+    pointer-events:none;
+}
+
+/* Islamic crescent moon */
+.moon{
+    position:absolute;
+    top:8%;
+    right:12%;
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    box-shadow:
+        -25px 0 0 0 #fff,
+        0 0 40px #fff,
+        0 0 80px rgba(255,255,255,0.6);
+    opacity:0.9;
+}
+
+/* Container */
+.container{
+    z-index:5;
+    padding:35px;
+    border-radius:25px;
+    backdrop-filter: blur(10px);
+    background: rgba(0,0,0,0.35);
+    box-shadow: 0 0 25px #ff4d6d66, 0 0 50px #ff4d6d33;
+    animation: fadeIn 2s ease;
+}
+
+h1{
+    font-size:3em;
+    color:#ff4d6d;
+    text-shadow:0 0 15px #ff4d6d, 0 0 30px #ff4d6d88;
+}
+
+p{
+    font-size:1.3em;
+    line-height:1.8;
+    margin:20px 0;
+}
+
+h2{
+    margin-top:25px;
+    color:#ffd6e0;
+    text-shadow:0 0 10px #ff4d6d;
+}
+
+button{
+    font-size:1.1em;
+    padding:12px 30px;
+    margin:10px;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.yes{
+    background:#ff4d6d;
+    color:#fff;
+    box-shadow:0 0 15px #ff4d6d;
+}
+.yes:hover{transform:scale(1.1);}
+
+.no{
+    background:#444;
+    color:#ccc;
+}
+.no:hover{transform:translateX(50px);}
+
+.insta{
+    background:#e1306c;
+    color:#fff;
+    font-weight:bold;
+    box-shadow:0 0 15px #e1306c;
+}
+
+.signature{
+    margin-top:35px;
+    opacity:0.85;
+}
+
+/* Hearts */
+.heart{
+    position:absolute;
+    color:#ff4d6d;
+    font-size:22px;
+    animation: floatUp 6s linear infinite;
+    opacity:0.8;
+}
+
+/* Falling petals */
+.petal{
+    position:absolute;
+    top:-10vh;
+    font-size:26px;
+    animation: fall linear infinite;
+    opacity:0.85;
+}
+
+/* Flower explosion */
+.explosion{
+    position:absolute;
+    font-size:34px;
+    animation: explode 2.8s ease-out forwards;
+}
+
+/* YES message */
+.yes-message{
+    position:fixed;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%) scale(0.5);
+    font-size:3em;
+    font-weight:bold;
+    color:#fff;
+    text-shadow:
+        0 0 15px #ff4d6d,
+        0 0 30px #ff4d6d,
+        0 0 60px #ff4d6d;
+    opacity:0;
+    animation: yesGlow 3s ease forwards;
+    z-index:10;
+}
+
+@keyframes floatUp{
+    0%{transform:translateY(100vh) scale(0.5);}
+    100%{transform:translateY(-10vh) scale(1.2); opacity:0;}
+}
+
+@keyframes fall{
+    0%{transform:translateY(0) rotate(0deg);}
+    100%{transform:translateY(110vh) rotate(360deg); opacity:0;}
+}
+
+@keyframes explode{
+    0%{transform:translate(0,0) scale(0.2); opacity:1;}
+    100%{transform:translate(var(--x), var(--y)) scale(1.6); opacity:0;}
+}
+
+@keyframes yesGlow{
+    0%{opacity:0; transform:translate(-50%,-50%) scale(0.5);}
+    30%{opacity:1; transform:translate(-50%,-50%) scale(1.1);}
+    100%{opacity:0; transform:translate(-50%,-50%) scale(1.4);}
+}
+
+@keyframes fadeIn{
+    from{opacity:0; transform:scale(0.9);}
+    to{opacity:1; transform:scale(1);}
+}
+</style>
+</head>
+
+<body>
+
+<!-- Background Music -->
+<audio autoplay loop>
+    <source src="you-and-i-lexnour.mp3" type="audio/mpeg">
+</audio>
+
+<div class="moon"></div>
+<div class="glow"></div>
+
+<div class="container">
+    <h1>𝐌𝐘 𝐋𝐨𝐕𝐞 𝐄𝐒𝐒𝐈𝐄❤️</h1>
+
+    <p>
+        Every smile of yours feels like a blessing,  
+        every thought of you warms my heart.  
+        In this world and the next, I choose you.I WILL ALWAYS LOVE YOU BABE🥹 🌙✨
+    </p>
+
+    <p>
+        From <b>₭ł₦₲ ₣₳ⱤⱧ₳₦ ☪️</b>, with love written in every heartbeat…
+    </p>
+
+    <h2>Will you be my Valentine? 💘</h2>
+
+    <div>
+        <button class="yes" onclick="yesClicked()">Yes 💖</button>
+        <button class="no">No 🙈</button><br>
+        <button class="insta" onclick="contactAdmin()">💬 Contact Admin</button>
+    </div>
+
+    <div class="signature">
+        Made with LoVE ❤️ by <b>₭ł₦₲ ₣₳ⱤⱧ₳₦</b>
+    </div>
+</div>
+
+<script>
+/* Floating hearts */
+setInterval(()=>{
+    const h=document.createElement("div");
+    h.className="heart";
+    h.innerHTML="❤️";
+    h.style.left=Math.random()*100+"vw";
+    h.style.animationDuration=(4+Math.random()*3)+"s";
+    document.body.appendChild(h);
+    setTimeout(()=>h.remove(),7000);
+},300);
+
+/* Falling petals */
+setInterval(()=>{
+    const p=document.createElement("div");
+    p.className="petal";
+    p.innerHTML=["🌸","🌺","💮","🌷"][Math.floor(Math.random()*4)];
+    p.style.left=Math.random()*100+"vw";
+    p.style.animationDuration=(6+Math.random()*4)+"s";
+    document.body.appendChild(p);
+    setTimeout(()=>p.remove(),10000);
+},450);
+
+/* YES action */
+function yesClicked(){
+    const cx=window.innerWidth/2;
+    const cy=window.innerHeight/2;
+
+    // flower explosion
+    for(let i=0;i<80;i++){
+        const f=document.createElement("div");
+        f.className="explosion";
+        f.innerHTML=["🌸","🌹","💐","🌷","🌺"][Math.floor(Math.random()*5)];
+        f.style.left=cx+"px";
+        f.style.top=cy+"px";
+        f.style.setProperty("--x",(Math.random()*600-300)+"px");
+        f.style.setProperty("--y",(Math.random()*600-300)+"px");
+        document.body.appendChild(f);
+        setTimeout(()=>f.remove(),3000);
+    }
+
+    // glowing YES message
+    const msg=document.createElement("div");
+    msg.className="yes-message";
+    msg.innerHTML="She said YES! 💖";
+    document.body.appendChild(msg);
+    setTimeout(()=>msg.remove(),3000);
+}
+
+function contactAdmin(){
+    window.open("https://instagram.com/mr_savageprime","_blank");
+}
+</script>
+
+</body>
+</html>
